@@ -1,0 +1,28 @@
+# Build outputs
+.gradle/
+build/
+android/.gradle/
+android/build/
+android/app/build/
+local.properties
+*.iml
+.idea/
+
+# Signing material / credentials (never commit)
+*.keystore
+*.jks
+*.p12
+keystore.properties
+*.apk
+*.aab
+*.ap_
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

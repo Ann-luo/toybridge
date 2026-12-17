@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="未连接"
+        android:textSize="16sp"
+        android:paddingBottom="6dp" />
+
+    <TextView
+        android:id="@+id/capLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="最高上限：100%" />
+
+    <SeekBar
+        android:id="@+id/capSeek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="100" />
+
+    <TextView
+        android:id="@+id/modeLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="模式：手动强度（0-100%）" />
+
+    <SeekBar
+        android:id="@+id/modeSeek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="6"
+        android:progress="0" />
+
+    <TextView
+        android:id="@+id/modeLevelLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="模式档位：1 / 5（选模式后启用）" />
+
+    <SeekBar
+        android:id="@+id/modeLevelSeek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="5"
+        android:progress="1" />
+
+    <TextView
+        android:id="@+id/levelLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="手动强度：0%" />
+
+    <SeekBar
+        android:id="@+id/levelSeek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0" />
+
+    <Button
+        android:id="@+id/btnScan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="扫描设备" />
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="立即停止" />
+
+    <TextView
+        android:id="@+id/tip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:text="模式0=手动强度（55 04 帧），模式1-5=花样，模式6=智能模式（55 03 帧）+档位1-5。\n本地接口 127.0.0.1:8896：/status /set?level=0-100 /mode?mode=1-6&amp;level=1-5 /stop（均需 token）\n安全：单次最长10分钟、30秒无指令自动停、断开自动停" />
+
+    <ListView
+        android:id="@+id/devices"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>
